@@ -1,0 +1,8 @@
+#!/home/ryzen/fast_api_generator_backend/outputs/33bf10ff-c6bc-4318-a3a1-aa48e353f40c/.venv/bin/python3.11
+# -*- coding: utf-8 -*-
+import re
+import sys
+from idna.cli import main
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.exit(main())

@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    ports:
+      - "48495:48495"
+    environment:
+      - PORT=48495
+    env_file:
+      - .env_33bf10ff-c6bc-4318-a3a1-aa48e353f40c

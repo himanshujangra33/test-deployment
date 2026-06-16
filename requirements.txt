@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+python-dotenv
+python-jose
+passlib[bcrypt]
+bcrypt==4.0.1
+greenlet
+httpx
+pytest
+pytest-asyncio
+openpyxl
+python-docx
+email-validator
